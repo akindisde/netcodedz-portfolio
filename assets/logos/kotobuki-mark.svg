@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Kotobuki-yu">
+  <title>Kotobuki-yu</title>
+  <rect width="256" height="256" fill="#122955"/>
+  <rect x="10" y="10" width="236" height="236" fill="none" stroke="#B5E4E1" stroke-width="8"/>
+  <rect x="40" y="42" width="176" height="14" fill="#B5E4E1"/>
+  <path fill="#B5E4E1" d="M50 70h68v112c0 18-16 28-34 28s-34-10-34-28V70z"/>
+  <path fill="#B5E4E1" d="M138 70h68v112c0 18-16 28-34 28s-34-10-34-28V70z"/>
+  <circle cx="128" cy="138" r="22" fill="#BE241F"/>
+  <circle cx="128" cy="138" r="8" fill="#122955"/>
+</svg>

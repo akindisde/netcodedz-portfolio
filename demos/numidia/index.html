@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr-DZ" dir="ltr" data-theme="bench" data-density="cozy">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="PC gaming et composants garantis, montés et testés à Alger. Livraison dans les 58 wilayas, paiement à la livraison." />
+    <meta name="theme-color" content="#f2eee6" />
+    <title>Démo · Numidia — PC gaming et composants, montés à Alger</title>
+    <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/ReadexPro-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('nm:prefs') || '{}');
+        var h = document.documentElement;
+        if (p.theme) h.dataset.theme = p.theme;
+        if (p.density) h.dataset.density = p.density;
+        if (p.lang === 'ar') { h.lang = 'ar-DZ'; h.dir = 'rtl'; }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/main-CxG6wdm2.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/Plate-DPFqRmmP.js">
+    <link rel="stylesheet" crossorigin href="./assets/Plate-Cpcdm-zs.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-B3C2ZI8c.css">
+  
+    <style>
+      .demo-banner { margin: 0; padding: 0.55rem 1rem; background: #1a1a1a; color: #f4efe6; font: 600 0.92rem/1.45 Archivo, sans-serif; text-align: center; border-bottom: 3px solid #f4efe6; }
+    </style>
+</head>
+  <body>
+    <p class="demo-banner" role="note">Site de démonstration. NUMIDIA est une boutique fictive. <span lang="ar" dir="rtl">موقع تجريبي. نوميديا متجر خيالي.</span></p>
+
+    <div id="root"></div>
+    <script>
+      (function () {
+        var targets = {
+          "PC montés": "#catalog",
+          "Cartes graphiques": "#catalog",
+          "Écrans": "#catalog",
+          "Onduleurs": "#catalog",
+          "Suivi de commande": "#faq",
+          "Livraison & frais": "#delivery",
+          "Garantie & SAV": "#proof",
+          "Retours": "#faq",
+          "Nos ateliers": "#proof",
+          "حواسيب مركّبة": "#catalog",
+          "بطاقات الرسوميات": "#catalog",
+          "الشاشات": "#catalog",
+          "المموّجات": "#catalog",
+          "تتبّع الطلب": "#faq",
+          "التوصيل والرسوم": "#delivery",
+          "الضمان وخدمة ما بعد البيع": "#proof",
+          "الإرجاع": "#faq",
+          "ورشاتنا": "#proof"
+        };
+        function retarget() {
+          document.querySelectorAll("footer a").forEach(function (link) {
+            var href = targets[link.textContent.trim()];
+            if (href && link.getAttribute("href") !== href) link.setAttribute("href", href);
+          });
+        }
+        var root = document.getElementById("root");
+        new MutationObserver(retarget).observe(root, { childList: true, subtree: true });
+        retarget();
+      })();
+    </script>
+  </body>
+</html>

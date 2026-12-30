@@ -1,0 +1,18 @@
+# Local-only admin tools and preview server: never commit or deploy
+admin/
+serve.py
+
+# Demo back offices are not part of the public repository
+demos/*/admin.html
+demos/*/assets/admin-*
+demos/*/admin/
+
+# Local Pages staging directory
+_site/
+
+# Local secrets and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

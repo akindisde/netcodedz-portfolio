@@ -1,0 +1,76 @@
+name: Deploy portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      # actions/checkout v7.0.1 — pinned to a full commit SHA.
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Assemble public site
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site
+
+          # Explicit allowlist: nothing outside this list is published.
+          cp -R index.html consult.html contact.html projects.html team.html robots.txt .nojekyll assets css data js demos _site/
+
+          # Defense in depth: remove demo back-office files if they are ever added.
+          find _site/demos -type d -name admin -prune -exec rm -rf {} +
+          find _site/demos -type f \( -name 'admin.html' -o -name 'admin-*.js' -o -name 'admin-*.css' \) -delete
+
+          # Fail the build if any local-admin or back-office artifact reached staging.
+          test ! -e _site/admin
+          test ! -e _site/serve.py
+          if [ -n "$(find _site/demos -type d -name admin -print -quit)" ]; then
+            echo "Refusing to publish a demo admin directory" >&2
+            exit 1
+          fi
+          if [ -n "$(find _site/demos -type f \( -name 'admin.html' -o -name 'admin-*.js' -o -name 'admin-*.css' \) -print -quit)" ]; then
+            echo "Refusing to publish demo back-office assets" >&2
+            exit 1
+          fi
+
+      # actions/configure-pages v6.0.0 — pinned to a full commit SHA.
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      # actions/upload-pages-artifact v5.0.1 — pinned to a full commit SHA.
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+          include-hidden-files: true
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # actions/deploy-pages v5.0.1 — pinned to a full commit SHA.
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

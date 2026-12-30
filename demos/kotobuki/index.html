@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo · 寿湯 Kotobuki-yu｜中崎の銭湯 · Public bath in Nakazaki, Osaka</title>
+  <meta name="description" content="大阪・中崎の銭湯、寿湯。15:00–24:00、木曜定休。大人600円。A wood-fired neighbourhood bathhouse in Nakazaki, Osaka, since 1956. Open 15:00–24:00, closed Thursdays.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700&display=swap" media="print" onload="this.onload=null;this.media='all'">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="site.js" defer></script>
+
+  <style>
+    .demo-banner { margin: 0; padding: 0.55rem 1rem; background: #16324f; color: #f4f7fb; font: 700 0.92rem/1.45 "Zen Maru Gothic", sans-serif; text-align: center; border-bottom: 3px solid #f4f7fb; }
+  </style>
+</head>
+<body>
+  <p class="demo-banner" role="note"><span lang="ja">デモサイト。寿湯は架空の銭湯です。</span> <span lang="en">Demo website. Kotobuki-yu is a fictional bathhouse.</span></p>
+
+  <a class="skip" href="#main"><span lang="ja">本文へ</span> <span lang="en">Skip to content</span></a>
+
+  <div class="frame">
+    <header class="wall">
+      <h1 class="wordmark">
+        <a href="#top">
+          <img class="wordmark__mark" src="logo.svg" alt="" width="40" height="40">
+          <span class="wordmark__ja" lang="ja">寿湯</span>
+          <span class="wordmark__en" lang="en">Kotobuki-yu</span>
+          <span class="visually-hidden" lang="en">, public bathhouse in Nakazaki, Osaka</span>
+        </a>
+        <span class="wordmark__since"><span lang="ja">中崎の銭湯・1956年から</span> <span lang="en">Nakazaki, Osaka · since 1956</span></span>
+      </h1>
+
+      <div class="wall__status">
+        <p class="status" id="status" data-state="static">
+          <span class="status__mark" aria-hidden="true">●</span>
+          <span class="status__text">
+            <span class="status__ja" lang="ja">営業時間 15:00–24:00（木曜定休）</span>
+            <span class="status__en" lang="en">Open 15:00–24:00, closed Thursdays</span>
+          </span>
+        </p>
+        <p class="today__herb" id="today-herb" hidden></p>
+      </div>
+
+      <div class="thermo" aria-hidden="true">
+        <div class="thermo__scale">
+          <span class="thermo__num" style="--t:45">45</span>
+          <span class="thermo__num" style="--t:40">40</span>
+          <span class="thermo__num" style="--t:35">35</span>
+          <span class="thermo__num" style="--t:30">30</span>
+          <span class="thermo__num" style="--t:25">25</span>
+          <span class="thermo__num" style="--t:20">20</span>
+          <span class="thermo__num" style="--t:15">15</span>
+        </div>
+        <div class="thermo__ticks"></div>
+        <div class="thermo__tube"><div class="thermo__fill"></div></div>
+        <div class="thermo__tags">
+          <p class="thermo__tag thermo__tag--off" style="--t:48"><b>↑ 90°</b> <span lang="ja">サウナ・目盛りの外</span> <span lang="en">Sauna: off the scale</span></p>
+          <p class="thermo__tag thermo__tag--hot" style="--t:42"><b>42°</b> <span lang="ja">あつ湯</span> <span lang="en">Hot</span></p>
+          <p class="thermo__tag thermo__tag--herb" style="--t:40"><b>40°</b> <span lang="ja">薬湯</span> <span lang="en">Herbal</span></p>
+          <p class="thermo__tag thermo__tag--cold" style="--t:17"><b>17°</b> <span lang="ja">水風呂</span> <span lang="en">Cold</span></p>
+        </div>
+      </div>
+    </header>
+
+    <div class="pane">
+      <nav class="nav" aria-label="ページ内 / On this page">
+        <ul>
+          <li><a href="#prices"><span lang="ja">料金</span><span lang="en">Prices</span></a></li>
+          <li><a href="#how"><span lang="ja">入り方</span><span lang="en">How to bathe</span></a></li>
+          <li><a href="#baths"><span lang="ja">お風呂</span><span lang="en">The baths</span></a></li>
+          <li><a href="#calendar"><span lang="ja">薬湯暦</span><span lang="en">Calendar</span></a></li>
+          <li><a href="#story"><span lang="ja">寿湯のこと</span><span lang="en">Our story</span></a></li>
+          <li><a href="#access"><span lang="ja">場所</span><span lang="en">Getting here</span></a></li>
+        </ul>
+      </nav>
+
+  <main id="main">
+    <section class="notice today" id="top" aria-labelledby="today-title">
+      <h2 class="notice__head" id="today-title">
+        <span class="h-ja" lang="ja">ようこそ</span>
+        <span class="h-en" lang="en">Welcome</span>
+      </h2>
+
+      <div class="today__facts">
+        <dl class="facts">
+          <div>
+            <dt><span lang="ja">営業時間</span> <span lang="en">Hours</span></dt>
+            <dd><span class="num">15:00–24:00</span>
+              <span class="facts__note"><span lang="ja">木曜日は休み</span> / <span lang="en">Closed Thursdays</span></span></dd>
+          </div>
+          <div>
+            <dt><span lang="ja">大人</span> <span lang="en">Adults</span></dt>
+            <dd><span class="num">¥600</span>
+              <span class="facts__note"><span lang="ja">子ども ¥250</span> / <span lang="en">Children ¥250</span></span></dd>
+          </div>
+          <div>
+            <dt><span lang="ja">場所</span> <span lang="en">Where</span></dt>
+            <dd><span class="num num--small" lang="ja">中崎2-14-7</span>
+              <span class="facts__note"><a href="#access"><span lang="ja">行き方</span> / <span lang="en">How to get here</span></a></span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="today__intro bi">
+        <p lang="ja">薪で沸かす、中崎の町のお風呂です。1956年から、同じ屋根の下で。はじめての方も、どうぞ気軽に。</p>
+        <p lang="en">A neighbourhood bath in Nakazaki, heated with wood since 1956. First time at a sentō? You're very welcome — the rules are below, and they're simpler than you think.</p>
+      </div>
+
+      <figure class="ph today__photo">
+        <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+        <figcaption>
+          <span lang="ja">写真予定：夕方の寿湯の正面。反りのある瓦屋根と「ゆ」ののれん、煙突の煙。</span>
+          <span lang="en">Photo to come: the front of Kotobuki-yu at dusk, with the curved tiled gable roof, the “ゆ” curtain and smoke from the chimney.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="notice" id="prices" aria-labelledby="prices-title">
+      <h2 class="notice__head" id="prices-title">
+        <span class="h-ja" lang="ja">料金と時間</span>
+        <span class="h-en" lang="en">Prices and hours</span>
+      </h2>
+
+      <div class="board-row">
+        <table class="board">
+          <caption class="visually-hidden">料金 / Prices</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span lang="ja">区分</span> <span lang="en">Who / what</span></th>
+              <th scope="col" class="board__price"><span lang="ja">料金</span> <span lang="en">Price</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="board__ja" lang="ja">大人</span><span class="board__en" lang="en">Adults <small>(secondary school and up / 中学生以上)</small></span></th>
+              <td class="board__price"><span class="num">¥600</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="board__ja" lang="ja">子ども</span><span class="board__en" lang="en">Children <small>(primary school and younger / 小学生以下)</small></span></th>
+              <td class="board__price"><span class="num">¥250</span></td>
+            </tr>
+          </tbody>
+          <tbody class="board__extras">
+            <tr>
+              <th scope="row"><span class="board__ja" lang="ja">サウナ</span><span class="board__en" lang="en">Sauna <small>(added to your bath / 入浴料にプラス)</small></span></th>
+              <td class="board__price"><span class="num">+¥200</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="board__ja" lang="ja">タオル</span><span class="board__en" lang="en">Towel <small>(yours to keep / お持ち帰りできます)</small></span></th>
+              <td class="board__price"><span class="num">¥200</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="hours">
+          <h3 class="hours__title"><span lang="ja">営業時間</span> <span lang="en">Hours</span></h3>
+          <p class="hours__time num">15:00<span aria-hidden="true">–</span><span class="visually-hidden"> to </span>24:00</p>
+          <p class="hours__closed">
+            <span class="hours__tag" lang="ja">木曜定休</span>
+            <span lang="en">Closed every Thursday</span>
+          </p>
+          <div class="bi bi--tight">
+            <p lang="ja">お湯は14時ごろから薪で沸かしはじめます。煙突から煙が出ていたら、もうすぐです。</p>
+            <p lang="en">We light the wood boiler around 14:00. If the chimney is smoking, the water is nearly ready.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="notice" id="how" aria-labelledby="how-title">
+      <h2 class="notice__head" id="how-title">
+        <span class="h-ja" lang="ja">入り方</span>
+        <span class="h-en" lang="en">How to bathe here</span>
+      </h2>
+      <p class="lede bi">
+        <span lang="ja">はじめてでも大丈夫。わからないことは番台で聞いてください。</span>
+        <span lang="en">Never been to a sentō? Nothing here is hard. If you're unsure, ask at the counter — we like questions.</span>
+      </p>
+
+      <ol class="rules">
+        <li>
+          <p lang="ja">靴は入口の下足箱へ。番台でお支払い。</p>
+          <p lang="en">Put your shoes in a wooden locker at the door, then pay at the counter.</p>
+        </li>
+        <li>
+          <p lang="ja">男湯と女湯に分かれています。服や荷物は脱衣所のコインロッカーへ（100円玉は戻ります）。</p>
+          <p lang="en">Men and women bathe separately. Clothes and bags go in a coin locker in the changing room (your ¥100 coin comes back).</p>
+        </li>
+        <li>
+          <p lang="ja">湯船に入る前に、洗い場で体を洗ってください。</p>
+          <p lang="en">Wash your whole body at the taps <strong>before</strong> you get into any bath.</p>
+        </li>
+        <li>
+          <p lang="ja">タオルは湯船に入れないでください。頭の上にのせてどうぞ。</p>
+          <p lang="en">Keep your towel out of the water. On your head is fine.</p>
+        </li>
+        <li>
+          <p lang="ja">長い髪はまとめてください。</p>
+          <p lang="en">Tie up long hair so it stays out of the water.</p>
+        </li>
+        <li>
+          <p lang="ja">タオルを忘れたら番台で買えます（200円）。</p>
+          <p lang="en">Forgot a towel? We sell them at the counter for ¥200.</p>
+        </li>
+        <li>
+          <p lang="ja">脱衣所に戻る前に、体を軽くふいてください。お水もしっかり。</p>
+          <p lang="en">Pat yourself dry before going back to the changing room, and drink some water.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="notice" id="baths" aria-labelledby="baths-title">
+      <h2 class="notice__head" id="baths-title">
+        <span class="h-ja" lang="ja">お風呂</span>
+        <span class="h-en" lang="en">The baths</span>
+      </h2>
+
+      <div class="baths">
+        <ol class="bath-list">
+          <li class="bath bath--hot">
+            <p class="bath__temp num">42<span class="bath__unit">°C</span></p>
+            <h3 class="bath__name"><span lang="ja">あつ湯</span> <span class="bath__en" lang="en">Hot bath</span></h3>
+            <p lang="ja">常連さんの定位置。熱めなので、まずは肩まで3分から。タイルの富士山がいちばんよく見える場所です。</p>
+            <p lang="en">Where the regulars sit. It's hot, so start with three minutes up to your shoulders. The best view of our tiled Mt Fuji is from here.</p>
+          </li>
+          <li class="bath bath--herb">
+            <p class="bath__temp num"><span class="bath__approx" lang="ja">約</span>40<span class="bath__unit">°C</span></p>
+            <h3 class="bath__name"><span lang="ja">薬湯</span> <span class="bath__en" lang="en">Herbal bath</span></h3>
+            <p lang="ja">布袋に入れた薬草を浮かべます。中身は毎月かわります。今月の薬湯は下の暦で。</p>
+            <p lang="en">A cloth bag of herbs floats in the water, and the herb changes every month. This month's is in the calendar below.</p>
+          </li>
+          <li class="bath bath--cold">
+            <p class="bath__temp num">17<span class="bath__unit">°C</span></p>
+            <h3 class="bath__name"><span lang="ja">水風呂</span> <span class="bath__en" lang="en">Cold plunge</span></h3>
+            <p lang="ja">サウナやあつ湯のあとに。足から水をかけて、ゆっくり入ってください。</p>
+            <p lang="en">For after the sauna or the hot bath. Splash your feet first, then ease in slowly.</p>
+          </li>
+        </ol>
+      </div>
+
+      <p class="baths__sauna bi">
+        <span lang="ja">サウナ（+200円）は約90°C。この温度計には入りきりません。</span>
+        <span lang="en">The sauna (+¥200) runs at about 90 °C, which doesn't fit on our thermometer.</span>
+      </p>
+
+      <figure class="ph ph--wide">
+        <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+        <figcaption>
+          <span lang="ja">写真予定：浴室。壁一面のタイルの富士山と、手前のあつ湯。</span>
+          <span lang="en">Photo to come: the bath hall, with the tiled Mt Fuji mural across the back wall and the hot bath in front.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="notice" id="calendar" aria-labelledby="calendar-title">
+      <h2 class="notice__head" id="calendar-title">
+        <span class="h-ja" lang="ja">薬湯暦</span>
+        <span class="h-en" lang="en">Herbal-bath calendar</span>
+      </h2>
+      <p class="lede bi">
+        <span lang="ja">薬湯は月ごとにかわります。</span>
+        <span lang="en">The herbal bath changes on the first of every month.</span>
+      </p>
+
+      <ol class="months">
+        <li data-month="1"><span class="months__m"><span lang="ja">1月</span> <span lang="en">Jan</span></span><span class="months__ja" lang="ja">みかん湯</span><span class="months__en" lang="en">Mandarin peel</span></li>
+        <li data-month="2"><span class="months__m"><span lang="ja">2月</span> <span lang="en">Feb</span></span><span class="months__ja" lang="ja">生姜湯</span><span class="months__en" lang="en">Ginger</span></li>
+        <li data-month="3"><span class="months__m"><span lang="ja">3月</span> <span lang="en">Mar</span></span><span class="months__ja" lang="ja">よもぎ湯</span><span class="months__en" lang="en">Mugwort</span></li>
+        <li data-month="4"><span class="months__m"><span lang="ja">4月</span> <span lang="en">Apr</span></span><span class="months__ja" lang="ja">桜湯</span><span class="months__en" lang="en">Cherry leaf</span></li>
+        <li data-month="5"><span class="months__m"><span lang="ja">5月</span> <span lang="en">May</span></span><span class="months__ja" lang="ja">菖蒲湯</span><span class="months__en" lang="en">Iris leaves</span></li>
+        <li data-month="6"><span class="months__m"><span lang="ja">6月</span> <span lang="en">Jun</span></span><span class="months__ja" lang="ja">どくだみ湯</span><span class="months__en" lang="en">Dokudami</span></li>
+        <li data-month="7"><span class="months__m"><span lang="ja">7月</span> <span lang="en">Jul</span></span><span class="months__ja" lang="ja">桃の葉湯</span><span class="months__en" lang="en">Peach leaf</span></li>
+        <li data-month="8"><span class="months__m"><span lang="ja">8月</span> <span lang="en">Aug</span></span><span class="months__ja" lang="ja">ハッカ湯</span><span class="months__en" lang="en">Japanese mint</span></li>
+        <li data-month="9"><span class="months__m"><span lang="ja">9月</span> <span lang="en">Sep</span></span><span class="months__ja" lang="ja">菊湯</span><span class="months__en" lang="en">Chrysanthemum</span></li>
+        <li data-month="10"><span class="months__m"><span lang="ja">10月</span> <span lang="en">Oct</span></span><span class="months__ja" lang="ja">ほうじ茶湯</span><span class="months__en" lang="en">Roasted tea</span></li>
+        <li data-month="11"><span class="months__m"><span lang="ja">11月</span> <span lang="en">Nov</span></span><span class="months__ja" lang="ja">りんご湯</span><span class="months__en" lang="en">Apple</span></li>
+        <li data-month="12"><span class="months__m"><span lang="ja">12月</span> <span lang="en">Dec</span></span><span class="months__ja" lang="ja">柚子湯</span><span class="months__en" lang="en">Yuzu</span></li>
+      </ol>
+
+      <h3 class="sub-head"><span lang="ja">行事</span> <span lang="en">Events</span></h3>
+      <ul class="events">
+        <li>
+          <p class="events__when"><span lang="ja">毎月26日</span> <span lang="en">26th of every month</span></p>
+          <p lang="ja">「ふろの日」。タオル1枚サービス。</p>
+          <p lang="en">“Furo no hi” — 2-6 reads as <i>furo</i>, bath. A towel on the house.</p>
+        </li>
+        <li>
+          <p class="events__when"><span lang="ja">10月10日</span> <span lang="en">10 October</span></p>
+          <p lang="ja">銭湯の日。小学生以下は無料。</p>
+          <p lang="en">Sentō Day. Children of primary-school age and younger bathe free.</p>
+        </li>
+        <li>
+          <p class="events__when"><span lang="ja">冬至</span> <span lang="en">Winter solstice</span></p>
+          <p lang="ja">丸ごとの柚子を湯船いっぱいに浮かべます。</p>
+          <p lang="en">Whole yuzu fruit floated across the hot bath.</p>
+        </li>
+        <li>
+          <p class="events__when"><span lang="ja">12月31日</span> <span lang="en">31 December</span></p>
+          <p lang="ja">大晦日は翌1:00まで営業。1月1日・2日はお休み。</p>
+          <p lang="en">New Year's Eve: open until 1:00. Closed 1 and 2 January.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="notice" id="story" aria-labelledby="story-title">
+      <h2 class="notice__head" id="story-title">
+        <span class="h-ja" lang="ja">寿湯のこと</span>
+        <span class="h-en" lang="en">Our story</span>
+      </h2>
+      <div class="bi story__text">
+        <div lang="ja">
+          <p>祖父が1956年に建てた銭湯です。反りのある大きな瓦屋根、浴室の壁にはタイルの富士山。お湯はいまも、毎日薪で沸かしています。</p>
+          <p>三代目のわたしがやっていることは、ほとんど祖父と同じです。薪を割って、火を見て、湯加減をみる。それだけですが、それがいちばん大事だと思っています。</p>
+        </div>
+        <div lang="en">
+          <p>My grandfather built this bath in 1956. The roof is a tall curved gable of grey tiles, Mt Fuji is tiled across the bath wall, and we still heat the water with wood every day.</p>
+          <p>I'm the third of us to keep the fire going, and I do almost exactly what he did: split the wood, watch the fire, check the water. It isn't much, but it's the part that matters.</p>
+        </div>
+      </div>
+
+      <ul class="ph-grid">
+        <li>
+          <figure class="ph">
+            <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+            <figcaption><span lang="ja">写真予定：瓦屋根、見上げて。</span> <span lang="en">Photo to come: the gabled roof, seen from the street below.</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="ph">
+            <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+            <figcaption><span lang="ja">写真予定：薪釜に薪をくべる三代目の手。</span> <span lang="en">Photo to come: the owner's hands feeding timber into the wood boiler.</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="ph">
+            <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+            <figcaption><span lang="ja">写真予定：富士山のタイル絵、近くから。</span> <span lang="en">Photo to come: a close-up of the Mt Fuji tiles and their grout lines.</span></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="ph">
+            <div class="ph__frame" aria-hidden="true"><span lang="ja">写真</span> <span lang="en">Photo</span></div>
+            <figcaption><span lang="ja">写真予定：脱衣所のコインロッカーの列。</span> <span lang="en">Photo to come: the row of coin lockers in the changing room.</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section class="notice" id="access" aria-labelledby="access-title">
+      <h2 class="notice__head" id="access-title">
+        <span class="h-ja" lang="ja">場所</span>
+        <span class="h-en" lang="en">Getting here</span>
+      </h2>
+
+      <div class="access">
+        <div class="access__text">
+          <address class="address">
+            <span class="address__ja" lang="ja" id="address-ja"><span class="nowrap">〒530-0016</span> <span class="nowrap">大阪市北区</span><span class="nowrap">中崎2-14-7</span></span>
+            <span class="address__en" lang="en" id="address-en"><span class="nowrap">2-14-7</span> Nakazaki, Kita-ku, Osaka <span class="nowrap">530-0016</span></span>
+          </address>
+          <div class="bi bi--tight">
+            <p lang="ja">地下鉄谷町線「中崎町」駅から歩いて約5分。住宅街の細い道にあります。反りのある瓦屋根と煙突が目印です。</p>
+            <p lang="en">About 5 minutes' walk from Nakazakichō Station on the Tanimachi subway line. We're on a narrow residential street; look for the curved tiled roof and the chimney.</p>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn--primary" type="button" id="copy-address" data-state="idle">
+              <span class="btn__label"><span lang="ja">住所をコピー</span> <span lang="en">Copy address</span></span>
+            </button>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=2-14-7%20Nakazaki%2C%20Kita-ku%2C%20Osaka">
+              <span class="btn__label"><span lang="ja">地図アプリで開く</span> <span lang="en">Open in maps</span></span>
+            </a>
+          </div>
+          <p class="feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <figure class="ph ph--map">
+          <div class="ph__frame" aria-hidden="true"><span lang="ja">地図</span> <span lang="en">Map</span></div>
+          <figcaption><span lang="ja">地図予定：中崎町駅から寿湯までの手描きの道順。</span> <span lang="en">Map to come: a simple drawn route from Nakazakichō Station to the bath.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__mark"><span lang="ja">寿湯</span> <span lang="en">Kotobuki-yu</span></p>
+      <p><span lang="ja">15:00–24:00・木曜定休</span><br><span lang="en">Open 15:00–24:00 · Closed Thursdays</span></p>
+      <p><span lang="ja">大阪市北区中崎2-14-7</span><br><span lang="en">2-14-7 Nakazaki, Kita-ku, Osaka</span></p>
+      <p class="footer__small"><span lang="ja">薪で沸かして、三代目。</span> <span lang="en">Wood-fired, third generation.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

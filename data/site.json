@@ -1,0 +1,518 @@
+{
+  "site": {
+    "name": "NetCodeDZ",
+    "line": "Networks, software and AI, built and run by one team.",
+    "headline": "One team for your network, software and AI.",
+    "problem": "The network, the software and the automation sit with different people, and nobody answers when one of them breaks.",
+    "cta": "See the work",
+    "email": "",
+    "githubRepo": "",
+    "i18n": {
+      "fr": {
+        "line": "Réseaux, logiciels et IA, conçus et suivis par une seule équipe."
+      },
+      "ar": {
+        "line": "شبكات وبرمجيات وذكاء اصطناعي، يبنيها ويتابعها فريق واحد."
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "timekeep",
+      "name": "TimeKeep",
+      "kind": "Attendance",
+      "category": "web",
+      "problem": "Punches stay on the ZKTeco terminal. The Windows-only software does not show who is late, absent, or still in.",
+      "summary": "Self-hosted attendance management for ZKTeco terminals, used in the browser and able to run offline.",
+      "slogan": "Self-hosted attendance for ZKTeco terminals.",
+      "cta": "See today’s attendance",
+      "logo": "assets/logos/timekeep-mark.png",
+      "thumbnail": "assets/thumbs/timekeep-en.png",
+      "thumbnails": {
+        "en": "assets/thumbs/timekeep-en.png",
+        "fr": "assets/thumbs/timekeep-fr.png",
+        "ar": "assets/thumbs/timekeep-ar.png"
+      },
+      "cover": "assets/thumbs/timekeep-en.png",
+      "href": "",
+      "repo": "",
+      "demo": false,
+      "ground": "#F7F4EF",
+      "ink": "#111111",
+      "accent": "#F7A542",
+      "tags": [
+        "Attendance",
+        "ZKTeco",
+        "Self-hosted"
+      ],
+      "does": "Self-hosted attendance for ZKTeco terminals.",
+      "image": "assets/shots/timekeep/dashboard.png",
+      "showcase": [
+        "assets/shots/timekeep/dashboard.png",
+        "assets/shots/timekeep/daily.png",
+        "assets/shots/timekeep/punches.png",
+        "assets/shots/timekeep/employees.png"
+      ],
+      "i18n": {
+        "fr": {
+          "problem": "Les pointages restent sur le terminal ZKTeco. Le logiciel Windows ne montre pas qui est en retard, absent, ou encore présent.",
+          "summary": "Gestion des présences auto-hébergée pour les terminaux ZKTeco, lue dans le navigateur et utilisable hors ligne.",
+          "slogan": "Présences auto-hébergées pour les terminaux ZKTeco.",
+          "cta": "Voir les présences du jour",
+          "does": "Présences auto-hébergées pour les terminaux ZKTeco.",
+          "tags": [
+            "Présences",
+            "ZKTeco",
+            "Auto-hébergé"
+          ]
+        },
+        "ar": {
+          "problem": "تبقى البصمات على جهاز ZKTeco. برنامج ويندوز لا يُظهر من تأخر أو غاب أو ما زال في العمل.",
+          "summary": "إدارة حضور مستضافة ذاتياً لأجهزة ZKTeco، تُستخدم من المتصفح وتعمل دون اتصال.",
+          "slogan": "حضور مستضاف ذاتياً لأجهزة ZKTeco",
+          "cta": "شاهد حضور اليوم",
+          "does": "حضور مستضاف ذاتياً لأجهزة ZKTeco",
+          "tags": [
+            "الحضور",
+            "ZKTeco",
+            "مستضاف ذاتياً"
+          ]
+        }
+      }
+    },
+    {
+      "id": "numidia",
+      "name": "NUMIDIA",
+      "kind": "PC store showcase",
+      "category": "web",
+      "problem": "A buyer in Algeria cannot tell if the PC was tested, what it costs in dinars, or whether cash on delivery is real.",
+      "summary": "A storefront, a PC builder and a back office. The catalogue is demo data.",
+      "slogan": "A PC storefront, a builder that checks the parts, and a back office.",
+      "cta": "Start from your budget",
+      "logo": "assets/logos/numidia-mark.svg",
+      "thumbnail": "assets/thumbs/numidia-en.png",
+      "thumbnails": {
+        "en": "assets/thumbs/numidia-en.png",
+        "fr": "assets/thumbs/numidia-fr.png",
+        "ar": "assets/thumbs/numidia-ar.png"
+      },
+      "cover": "assets/thumbs/numidia-en.png",
+      "href": "demos/numidia/",
+      "repo": "",
+      "demo": true,
+      "ground": "#F2EEE6",
+      "ink": "#141714",
+      "accent": "#D1261D",
+      "tags": [
+        "Showcase",
+        "PC store",
+        "Algeria"
+      ],
+      "does": "A PC storefront, a builder that checks the parts, and a back office.",
+      "image": "assets/shots/numidia/screen-1.png",
+      "showcase": [
+        "assets/shots/numidia/screen-1.png",
+        "assets/shots/numidia/screen-2.png",
+        "assets/shots/numidia/screen-3.png"
+      ],
+      "i18n": {
+        "fr": {
+          "problem": "Un acheteur en Algérie ne sait pas si le PC a été testé, quel est son prix en dinars, ni si le paiement à la livraison est réel.",
+          "summary": "Une vitrine, un configurateur et un back-office. Le catalogue est une donnée de démonstration.",
+          "slogan": "Une vitrine PC, un configurateur qui vérifie les pièces, et un back-office.",
+          "cta": "Partir de votre budget",
+          "does": "Une vitrine PC, un configurateur qui vérifie les pièces, et un back-office.",
+          "tags": [
+            "Vitrine",
+            "Magasin PC",
+            "Algérie"
+          ]
+        },
+        "ar": {
+          "problem": "المشتري في الجزائر لا يعرف إن كان الحاسوب قد اختُبر، ولا سعره بالدينار، ولا إن كان الدفع عند الاستلام حقيقياً.",
+          "summary": "واجهة متجر، ومجمّع حواسيب، ومكتب خلفي. الكتالوج بيانات تجريبية.",
+          "slogan": "واجهة متجر للحواسيب، ومجمّع يتحقق من القطع، ومكتب خلفي",
+          "cta": "ابدأ من ميزانيتك",
+          "does": "واجهة متجر للحواسيب، ومجمّع يتحقق من القطع، ومكتب خلفي",
+          "tags": [
+            "عرض",
+            "متجر حواسيب",
+            "الجزائر"
+          ]
+        }
+      }
+    },
+    {
+      "id": "brindle",
+      "name": "Brindle Vets",
+      "kind": "Demo site",
+      "category": "web",
+      "problem": "At night, a worried owner cannot find the emergency number, or tell if the practice is open.",
+      "summary": "A fictional neighbourhood vet practice in Sheffield.",
+      "slogan": "A neighbourhood vet site that shows today’s hours and the night number.",
+      "cta": "See the emergency number",
+      "logo": "assets/logos/brindle-mark.svg",
+      "thumbnail": "assets/thumbs/brindle-en.png",
+      "thumbnails": {
+        "en": "assets/thumbs/brindle-en.png",
+        "fr": "assets/thumbs/brindle-fr.png",
+        "ar": "assets/thumbs/brindle-ar.png"
+      },
+      "cover": "assets/thumbs/brindle-en.png",
+      "href": "demos/brindle/",
+      "repo": "",
+      "demo": true,
+      "ground": "#143B2A",
+      "ink": "#F3F8F4",
+      "accent": "#B1281F",
+      "tags": [
+        "Demo",
+        "Veterinary",
+        "Website"
+      ],
+      "does": "A neighbourhood vet site that shows today’s hours and the night number.",
+      "image": "assets/shots/brindle/screen-1.png",
+      "showcase": [
+        "assets/shots/brindle/screen-1.png",
+        "assets/shots/brindle/screen-2.png",
+        "assets/shots/brindle/screen-3.png"
+      ],
+      "i18n": {
+        "fr": {
+          "problem": "La nuit, un propriétaire inquiet ne trouve pas le numéro d’urgence, ni si le cabinet est ouvert.",
+          "summary": "Un cabinet vétérinaire de quartier fictif à Sheffield.",
+          "slogan": "Un site de vétérinaire de quartier qui montre les horaires du jour et le numéro de nuit.",
+          "cta": "Voir le numéro d’urgence",
+          "does": "Un site de vétérinaire de quartier qui montre les horaires du jour et le numéro de nuit.",
+          "tags": [
+            "Démo",
+            "Vétérinaire",
+            "Site"
+          ]
+        },
+        "ar": {
+          "problem": "في الليل، لا يجد صاحب الحيوان القلق رقم الطوارئ، ولا يعرف إن كانت العيادة مفتوحة.",
+          "summary": "عيادة بيطرية خيالية في حي بمدينة شيفيلد.",
+          "slogan": "موقع عيادة بيطرية في الحي يعرض مواعيد اليوم ورقم الليل",
+          "cta": "شاهد رقم الطوارئ",
+          "does": "موقع عيادة بيطرية في الحي يعرض مواعيد اليوم ورقم الليل",
+          "tags": [
+            "تجريبي",
+            "بيطري",
+            "موقع"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kotobuki",
+      "name": "Kotobuki-yu",
+      "kind": "Demo site",
+      "category": "web",
+      "problem": "Before leaving home, a visitor cannot tell if the bath is open, what it costs, or how to enter.",
+      "summary": "A fictional neighbourhood bathhouse in Osaka.",
+      "slogan": "A bathhouse site with today’s hours, the price and how to enter.",
+      "cta": "See today’s hours",
+      "logo": "assets/logos/kotobuki-mark.svg",
+      "thumbnail": "assets/thumbs/kotobuki-en.png",
+      "thumbnails": {
+        "en": "assets/thumbs/kotobuki-en.png",
+        "fr": "assets/thumbs/kotobuki-fr.png",
+        "ar": "assets/thumbs/kotobuki-ar.png"
+      },
+      "cover": "assets/thumbs/kotobuki-en.png",
+      "href": "demos/kotobuki/",
+      "repo": "",
+      "demo": true,
+      "ground": "#B5E4E1",
+      "ink": "#122955",
+      "accent": "#BE241F",
+      "tags": [
+        "Demo",
+        "Bathhouse",
+        "Website"
+      ],
+      "does": "A bathhouse site with today’s hours, the price and how to enter.",
+      "image": "assets/shots/kotobuki/screen-1.png",
+      "showcase": [
+        "assets/shots/kotobuki/screen-1.png",
+        "assets/shots/kotobuki/screen-2.png",
+        "assets/shots/kotobuki/screen-3.png"
+      ],
+      "i18n": {
+        "fr": {
+          "problem": "Avant de partir, un visiteur ne sait pas si le bain est ouvert, quel est le prix, ni comment entrer.",
+          "summary": "Un bain public de quartier fictif à Osaka.",
+          "slogan": "Un site de bains publics avec les horaires du jour, le prix et l’accès.",
+          "cta": "Voir les horaires du jour",
+          "does": "Un site de bains publics avec les horaires du jour, le prix et l’accès.",
+          "tags": [
+            "Démo",
+            "Bains publics",
+            "Site"
+          ]
+        },
+        "ar": {
+          "problem": "قبل مغادرة المنزل، لا يعرف الزائر إن كان الحمّام مفتوحاً، ولا السعر، ولا طريقة الدخول.",
+          "summary": "حمّام عام خيالي في حي بأوساكا.",
+          "slogan": "موقع حمّام عام يعرض مواعيد اليوم والسعر وطريقة الدخول",
+          "cta": "شاهد مواعيد اليوم",
+          "does": "موقع حمّام عام يعرض مواعيد اليوم والسعر وطريقة الدخول",
+          "tags": [
+            "تجريبي",
+            "حمّام",
+            "موقع"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tidewater",
+      "name": "Tidewater Night Ferry",
+      "kind": "Demo site",
+      "category": "web",
+      "problem": "On the night of the crossing, a passenger cannot tell if the boat is running, or when it arrives.",
+      "summary": "A fictional overnight ferry between Port Ellery and Skarna.",
+      "slogan": "Tonight’s sailing, the arrival, and whether the boat is running.",
+      "cta": "See tonight’s sailing",
+      "logo": "assets/logos/tidewater-mark.svg",
+      "thumbnail": "assets/thumbs/tidewater-en.png",
+      "thumbnails": {
+        "en": "assets/thumbs/tidewater-en.png",
+        "fr": "assets/thumbs/tidewater-fr.png",
+        "ar": "assets/thumbs/tidewater-ar.png"
+      },
+      "cover": "assets/thumbs/tidewater-en.png",
+      "href": "demos/tidewater/",
+      "repo": "",
+      "demo": true,
+      "ground": "#F7F3E9",
+      "ink": "#1B2025",
+      "accent": "#A01675",
+      "tags": [
+        "Demo",
+        "Ferry",
+        "Website"
+      ],
+      "does": "Tonight’s sailing, the arrival, and whether the boat is running.",
+      "image": "assets/shots/tidewater/screen-1.png",
+      "showcase": [
+        "assets/shots/tidewater/screen-1.png",
+        "assets/shots/tidewater/screen-2.png",
+        "assets/shots/tidewater/screen-3.png"
+      ],
+      "i18n": {
+        "fr": {
+          "problem": "La nuit de la traversée, un passager ne sait pas si le bateau circule, ni quand il arrive.",
+          "summary": "Un ferry de nuit fictif entre Port Ellery et Skarna.",
+          "slogan": "La traversée de ce soir, l’arrivée, et si le bateau circule.",
+          "cta": "Voir la traversée de ce soir",
+          "does": "La traversée de ce soir, l’arrivée, et si le bateau circule.",
+          "tags": [
+            "Démo",
+            "Ferry",
+            "Site"
+          ]
+        },
+        "ar": {
+          "problem": "ليلة الرحلة، لا يعرف المسافر إن كان القارب يعمل، ولا متى يصل.",
+          "summary": "عبّارة ليلية خيالية بين بورت إيليري وسكارنا.",
+          "slogan": "رحلة الليلة، وموعد الوصول، وما إذا كان القارب يعمل",
+          "cta": "شاهد رحلة الليلة",
+          "does": "رحلة الليلة، وموعد الوصول، وما إذا كان القارب يعمل",
+          "tags": [
+            "تجريبي",
+            "عبّارة",
+            "موقع"
+          ]
+        }
+      }
+    }
+  ],
+  "team": [
+    {
+      "id": "p01",
+      "role": "Founder and technical lead",
+      "name": "",
+      "bio": "",
+      "desc": "",
+      "tags": [],
+      "photo": "",
+      "socials": [],
+      "i18n": {
+        "fr": {
+          "role": "Fondateur et responsable technique"
+        },
+        "ar": {
+          "role": "المؤسس والمسؤول التقني"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "role": "Network and systems engineer",
+      "name": "",
+      "bio": "",
+      "desc": "",
+      "tags": [],
+      "photo": "",
+      "socials": [],
+      "i18n": {
+        "fr": {
+          "role": "Ingénieur réseaux et systèmes"
+        },
+        "ar": {
+          "role": "مهندس شبكات وأنظمة"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "role": "Software developer",
+      "name": "",
+      "bio": "",
+      "desc": "",
+      "tags": [],
+      "photo": "",
+      "socials": [],
+      "i18n": {
+        "fr": {
+          "role": "Développeur logiciel"
+        },
+        "ar": {
+          "role": "مطوّر برمجيات"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "role": "AI and automation engineer",
+      "name": "",
+      "bio": "",
+      "desc": "",
+      "tags": [],
+      "photo": "",
+      "socials": [],
+      "i18n": {
+        "fr": {
+          "role": "Ingénieur IA et automatisation"
+        },
+        "ar": {
+          "role": "مهندس ذكاء اصطناعي وأتمتة"
+        }
+      }
+    }
+  ],
+  "copy": {
+    "en": {
+      "skip": "Skip to the content",
+      "projects": "Projects",
+      "team": "The team",
+      "contact": "Contact us",
+      "consult": "Get a free consulting session",
+      "projectsLead": "Tags, the problem, and what each piece of work does",
+      "teamLead": "The roles behind the work",
+      "contactLead": "How to reach the team",
+      "consultLead": "A first conversation about the work",
+      "line": "Networks, software and AI, built and run by one team.",
+      "trackNet": "Networks and servers",
+      "trackDev": "Web and business software",
+      "trackAi": "Assistants and automation",
+      "catWeb": "Full stack web/mobile app",
+      "catNetwork": "Networking services",
+      "catAi": "AI services",
+      "clickMe": "Click me",
+      "close": "Close",
+      "built": "Built by NetCodeDZ",
+      "demo": "Demo",
+      "visit": "Visit the website",
+      "repo": "View the repository",
+      "emptyProjects": "No published work in this category yet.",
+      "emptyTeam": "No team members yet.",
+      "contactTitle": "A first conversation about the work.",
+      "contactBody": "One team looks at the network, the software or the AI.",
+      "consultTitle": "A first conversation, then a written list.",
+      "consultBody": "One team looks at the network, the software or the AI. The session ends with what is failing, in order.",
+      "footerLine": "A first conversation about the network, the software or the AI.",
+      "draft": "Draft preview. This is the copy saved in this browser, not the published file.",
+      "lang": "Language",
+      "themeDark": "Dark",
+      "themeLight": "Light"
+    },
+    "fr": {
+      "skip": "Aller au contenu",
+      "projects": "Projets",
+      "team": "Équipe",
+      "contact": "Nous contacter",
+      "consult": "Obtenir une séance de conseil gratuite",
+      "projectsLead": "Les tags, le problème, et ce que fait chaque travail",
+      "teamLead": "Les rôles derrière le travail",
+      "contactLead": "Comment joindre l’équipe",
+      "consultLead": "Un premier échange sur le travail",
+      "line": "Réseaux, logiciels et IA, conçus et suivis par une seule équipe.",
+      "trackNet": "Réseaux et serveurs",
+      "trackDev": "Web et logiciels métier",
+      "trackAi": "Assistants et automatisation",
+      "catWeb": "Application web ou mobile full stack",
+      "catNetwork": "Services réseau",
+      "catAi": "Services IA",
+      "clickMe": "Cliquez",
+      "close": "Fermer",
+      "built": "Réalisé par NetCodeDZ",
+      "demo": "Démo",
+      "visit": "Visiter le site",
+      "repo": "Voir le dépôt",
+      "emptyProjects": "Aucun travail publié dans cette catégorie pour le moment.",
+      "emptyTeam": "Aucun membre de l’équipe pour le moment.",
+      "contactTitle": "Un premier échange sur le travail.",
+      "contactBody": "Une seule équipe regarde le réseau, le logiciel ou l’IA.",
+      "consultTitle": "Un premier échange, puis une liste écrite.",
+      "consultBody": "Une seule équipe regarde le réseau, le logiciel ou l’IA. La séance se termine par ce qui ne va pas, dans l’ordre.",
+      "footerLine": "Un premier échange sur le réseau, le logiciel ou l’IA.",
+      "draft": "Aperçu du brouillon. C’est la copie enregistrée dans ce navigateur, pas le fichier publié.",
+      "lang": "Langue",
+      "themeDark": "Sombre",
+      "themeLight": "Clair"
+    },
+    "ar": {
+      "skip": "انتقل إلى المحتوى",
+      "projects": "المشاريع",
+      "team": "الفريق",
+      "contact": "تواصل معنا",
+      "consult": "احصل على جلسة استشارة مجانية",
+      "projectsLead": "الوسوم، والمشكلة، وما يقوم به كل عمل",
+      "teamLead": "الأدوار وراء العمل",
+      "contactLead": "كيف تصل إلى الفريق",
+      "consultLead": "حديث أول عن العمل",
+      "line": "شبكات وبرمجيات وذكاء اصطناعي، يبنيها ويتابعها فريق واحد.",
+      "trackNet": "الشبكات والخوادم",
+      "trackDev": "الويب وبرمجيات الأعمال",
+      "trackAi": "المساعدات والأتمتة",
+      "catWeb": "تطبيق ويب أو جوال متكامل",
+      "catNetwork": "خدمات الشبكات",
+      "catAi": "خدمات الذكاء الاصطناعي",
+      "clickMe": "انقر هنا",
+      "close": "إغلاق",
+      "built": "من تنفيذ NetCodeDZ",
+      "demo": "تجريبي",
+      "visit": "زيارة الموقع",
+      "repo": "عرض المستودع",
+      "emptyProjects": "لا يوجد عمل منشور في هذا التصنيف بعد.",
+      "emptyTeam": "لا يوجد أعضاء في الفريق بعد.",
+      "contactTitle": "حديث أول عن العمل.",
+      "contactBody": "فريق واحد ينظر إلى الشبكة أو البرمجيات أو الذكاء الاصطناعي.",
+      "consultTitle": "حديث أول، ثم قائمة مكتوبة.",
+      "consultBody": "فريق واحد ينظر إلى الشبكة أو البرمجيات أو الذكاء الاصطناعي. تنتهي الجلسة بما يتعطل، حسب الأولوية.",
+      "footerLine": "حديث أول عن الشبكة أو البرمجيات أو الذكاء الاصطناعي.",
+      "draft": "معاينة المسودة. هذه النسخة محفوظة في هذا المتصفح، وليست الملف المنشور.",
+      "lang": "اللغة",
+      "themeDark": "داكن",
+      "themeLight": "فاتح"
+    }
+  },
+  "settings": {
+    "projectSpeed": 0.34,
+    "previewSpeed": 0.42,
+    "teamSpeed": 0.34
+  }
+}

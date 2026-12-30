@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo · Tidewater Night Ferry · Port Ellery and Skarna, every night</title>
+  <meta name="description" content="The overnight ferry between Port Ellery and Skarna aboard the MV Corran Light. Tonight's sailing status, timetable, fares and booking.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.onload=null;this.media='all'">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .demo-banner { margin: 0; max-width: none; width: 100%; padding: 0.55rem 1rem; background: #102033; color: #f4efe6; font: 600 0.92rem/1.4 "Atkinson Hyperlegible Next", sans-serif; text-align: center; border-bottom: 3px solid #f4efe6; }
+  </style>
+</head>
+<body>
+  <p class="demo-banner" role="note">Demo website. Tidewater Night Ferry is a fictional service. The ports, ship and sailings are not real.</p>
+
+  <a class="skip" href="#tonight">Skip to tonight's sailing</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="wordmark" href="#top" aria-label="Tidewater Night Ferry, home">
+        <img class="wordmark__mark" src="logo.svg" alt="" width="36" height="36">
+        <span class="wordmark__sea">Tidewater</span>
+        <span class="wordmark__rest">Night Ferry</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="#tonight">Tonight</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#fares">Fares</a></li>
+          <li><a href="#night">On board</a></li>
+          <li><a class="nav__book" href="#book">Book</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap first">
+      <section class="status" id="tonight" aria-labelledby="status-heading" data-state="running">
+        <p class="kicker"><span id="status-date">Tuesday 22 December</span> · tonight</p>
+        <h1 id="status-heading" class="status__sentence">
+          The <span class="t" data-time="dep">22:30</span> from <span class="port" data-port="from">Port Ellery</span> to <span class="port" data-port="to">Skarna</span>
+          <span class="status__verdict" aria-live="polite">
+            <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <g class="mark__running"><circle cx="12" cy="12" r="9"/></g>
+              <g class="mark__delayed"><circle cx="12" cy="12" r="8" fill="none" stroke-width="2.5"/><path d="M12 4a8 8 0 0 1 0 16z"/></g>
+              <g class="mark__cancelled"><circle cx="12" cy="12" r="8" fill="none" stroke-width="2.5"/><path d="M8 8l8 8M16 8l-8 8" fill="none" stroke-width="2.5"/></g>
+            </svg>
+            <span id="status-word">is running.</span>
+          </span>
+        </h1>
+        <p class="status__detail" id="status-detail">Sailing as timetabled. Arrives Skarna 06:15 tomorrow.</p>
+        <dl class="status__facts">
+          <div><dt>Forecast for the crossing</dt><dd id="status-forecast">Southwest 4 or 5, occasionally 6 later. Rain at times. Moderate.</dd></div>
+          <div><dt>Last updated</dt><dd id="status-updated">16:05 by the purser's office. Next update by 19:00, sooner if the weather turns.</dd></div>
+        </dl>
+        <p class="status__actions">
+          <a class="button" href="#book">Book a crossing</a>
+          <a class="textlink" href="#timetable">See the next seven nights</a>
+        </p>
+      </section>
+
+      <aside class="pier" aria-labelledby="pier-heading">
+        <h2 id="pier-heading" class="kicker">At the pier tonight</h2>
+        <p class="pier__big"><span class="pier__label">Check-in closes</span> <span class="t" id="checkin-time">21:45</span></p>
+        <p>That is 45 minutes before we sail. After that we cannot load you, even if the ship is still alongside.</p>
+        <ul class="pier__list">
+          <li><strong>With a car:</strong> join the marshalling lanes and keep your booking reference to hand.</li>
+          <li><strong>On foot:</strong> check in at the terminal desk, then walk on when the crew call boarding.</li>
+          <li><strong>If the weather turns:</strong> this page changes first. Check it before you set off.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="band" id="timetable" aria-labelledby="timetable-heading">
+      <div class="wrap split">
+        <div class="split__main">
+          <p class="kicker">Timetable</p>
+          <h2 id="timetable-heading">One ship, one crossing a night</h2>
+          <p class="lede">The <i>Corran Light</i> sails one way each night and comes back the next, so the direction alternates. Every night of the year, weather permitting.</p>
+          <div class="table-scroll">
+            <table class="tt">
+              <caption class="visually-hidden">Sailings for the next seven nights</caption>
+              <thead>
+                <tr><th scope="col">Night</th><th scope="col">From</th><th scope="col">Check-in closes</th><th scope="col">Departs</th><th scope="col">Arrives</th></tr>
+              </thead>
+              <tbody id="tt-body">
+                <tr><th scope="row">Tue 22 Dec<span class="from">from Port Ellery</span></th><td>Port Ellery</td><td class="t">21:45</td><td class="t">22:30</td><td class="t">06:15</td></tr>
+                <tr><th scope="row">Wed 23 Dec<span class="from">from Skarna</span></th><td>Skarna</td><td class="t">22:15</td><td class="t">23:00</td><td class="t">06:45</td></tr>
+                <tr><th scope="row">Thu 24 Dec<span class="from">from Port Ellery</span></th><td>Port Ellery</td><td class="t">21:45</td><td class="t">22:30</td><td class="t">06:15</td></tr>
+                <tr><th scope="row">Fri 25 Dec<span class="from">from Skarna</span></th><td>Skarna</td><td class="t">22:15</td><td class="t">23:00</td><td class="t">06:45</td></tr>
+                <tr><th scope="row">Sat 26 Dec<span class="from">from Port Ellery</span></th><td>Port Ellery</td><td class="t">21:45</td><td class="t">22:30</td><td class="t">06:15</td></tr>
+                <tr><th scope="row">Sun 27 Dec<span class="from">from Skarna</span></th><td>Skarna</td><td class="t">22:15</td><td class="t">23:00</td><td class="t">06:45</td></tr>
+                <tr><th scope="row">Mon 28 Dec<span class="from">from Port Ellery</span></th><td>Port Ellery</td><td class="t">21:45</td><td class="t">22:30</td><td class="t">06:15</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Arrival is the following morning. In a gale we may hold the ship in port; when that happens the timetable shifts and this page says so first.</p>
+        </div>
+
+        <div class="split__side" id="fares" aria-labelledby="fares-heading">
+          <p class="kicker">Fares</p>
+          <h2 id="fares-heading">Single crossing, either way</h2>
+          <ul class="fares">
+            <li><span class="fares__price">£34</span><span class="fares__what">Foot passenger</span></li>
+            <li><span class="fares__price">£118</span><span class="fares__what">Car and driver<br><small>Extra passengers £34 each</small></span></li>
+            <li><span class="fares__price"><small>from</small> £65</span><span class="fares__what">Cabin, on top of your fare<br><small>48 cabins, berths made up</small></span></li>
+          </ul>
+          <p class="note">If we cancel for weather, you can move to the next sailing or have a full refund. Your choice, no fee.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="night" id="night" aria-labelledby="night-heading">
+      <div class="wrap">
+        <p class="kicker">Your night on board</p>
+        <h2 id="night-heading">The crossing, <i>hour by hour</i></h2>
+        <p class="lede">Tonight's passage from Port Ellery, as the navigator plots it. From Skarna, everything happens 30 minutes later.</p>
+
+        <div class="course" role="group" aria-labelledby="course-caption">
+          <p id="course-caption" class="course__caption"><span class="port">Port Ellery</span> <i>across the Sound by night to</i> <span class="port">Skarna</span></p>
+          <ol class="course__line" id="course">
+            <li data-min="0"><time>21:45</time><strong>Check-in closes</strong><span>Cars in the lanes, foot passengers through the terminal.</span></li>
+            <li data-min="45"><time>22:30</time><strong>Cast off</strong><span>The galley opens as we clear the harbour.</span></li>
+            <li data-min="135"><time>00:00</time><strong>Galley closes</strong><span>Last hot food. Tea and water all night.</span></li>
+            <li data-min="165"><time>00:30</time><strong>Lounge lights down</strong><span>The quiet lounge dims for sleepers.</span></li>
+            <li class="course__long" data-min="195"><time>01:00 to 05:45</time><strong>Open water</strong><span>The ship is dark and the engine steady.</span></li>
+            <li data-min="510"><time>06:15</time><strong>Alongside at Skarna</strong><span>Cars off first, then foot passengers.</span></li>
+          </ol>
+          <p class="course__now" id="course-now" hidden></p>
+        </div>
+
+        <div class="aboard">
+          <article>
+            <figure class="ph">
+              <div class="ph__box" role="img" aria-label="Photo placeholder: a made-up two-berth cabin with a reading lamp on and the porthole dark."><span>Photo to come</span><span>A made-up two-berth cabin, reading lamp on, porthole dark.</span></div>
+            </figure>
+            <h3>Cabins</h3>
+            <p>48 cabins with berths made up, so you can sleep through and wake at the pier. From £65 on top of your fare.</p>
+          </article>
+          <article>
+            <figure class="ph">
+              <div class="ph__box" role="img" aria-label="Photo placeholder: the galley counter at 23:00 with a hot plate being served."><span>Photo to come</span><span>The galley counter at 23:00, a hot plate being served.</span></div>
+            </figure>
+            <h3>The galley</h3>
+            <p>Hot food from when we sail until midnight. After that, tea, coffee and water are there all night.</p>
+          </article>
+          <article>
+            <figure class="ph">
+              <div class="ph__box" role="img" aria-label="Photo placeholder: the quiet lounge after midnight, lamps low, reclining seats, a passenger asleep under a blanket."><span>Photo to come</span><span>The quiet lounge after midnight, lamps low, someone asleep under a blanket.</span></div>
+            </figure>
+            <h3>The quiet lounge</h3>
+            <p>Reclining seats and low light for anyone without a cabin. Phones on silent, please.</p>
+          </article>
+          <article>
+            <figure class="ph">
+              <div class="ph__box" role="img" aria-label="Photo placeholder: a dog looking out of a car's rear window on the car deck."><span>Photo to come</span><span>A dog in a car's rear window on the car deck.</span></div>
+            </figure>
+            <h3>Pets</h3>
+            <p>Pets stay in your vehicle on the car deck for the crossing. Leave them water and a blanket.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="book" aria-labelledby="book-heading">
+      <div class="wrap split">
+        <div class="split__main">
+          <p class="kicker">Book</p>
+          <h2 id="book-heading">Book a crossing</h2>
+          <form class="form" id="book-form" novalidate>
+            <fieldset>
+              <legend>Which way?</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="from" value="Port Ellery" checked> <span>Port Ellery to Skarna <small>departs 22:30</small></span></label>
+                <label class="choice"><input type="radio" name="from" value="Skarna"> <span>Skarna to Port Ellery <small>departs 23:00</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="date">Night of travel</label>
+              <input type="date" id="date" name="date" required aria-describedby="date-hint date-error">
+              <p class="hint" id="date-hint">The night you sail. You arrive the next morning.</p>
+              <p class="error" id="date-error" hidden></p>
+            </div>
+
+            <fieldset>
+              <legend>How are you travelling?</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="mode" value="foot" checked> <span>On foot <small>£34 each</small></span></label>
+                <label class="choice"><input type="radio" name="mode" value="car"> <span>With a car <small>£118 car and driver</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="field field--short">
+              <label for="people" id="people-label">Passengers</label>
+              <input type="number" id="people" name="people" min="1" max="9" value="1" inputmode="numeric" aria-describedby="people-hint people-error">
+              <p class="hint" id="people-hint">Including the driver if you bring a car. Up to 9 per booking.</p>
+              <p class="error" id="people-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label class="check"><input type="checkbox" name="cabin" id="cabin"> <span>Add a cabin <small>from £65</small></span></label>
+            </div>
+
+            <button class="button" type="submit" id="book-submit">Check space and price</button>
+          </form>
+        </div>
+
+        <div class="split__side">
+          <div class="summary" id="summary" aria-live="polite">
+            <p class="kicker">Your crossing</p>
+            <p class="summary__empty" id="summary-body">Choose a night and how you are travelling, then check space. Your price appears here before you pay.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p class="wordmark wordmark--small"><span class="wordmark__sea">Tidewater</span> <span class="wordmark__rest">Night Ferry</span></p>
+      <p>MV <i>Corran Light</i>. Built 1978, refitted 2019. 340 passengers, 60 cars, 48 cabins.</p>
+      <p>Terminals at Port Ellery pier and Skarna pier. Sailings are subject to weather; this page is updated first.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

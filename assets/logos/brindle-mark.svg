@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Brindle Vets">
+  <title>Brindle Vets</title>
+  <rect width="256" height="256" fill="#143B2A"/>
+  <rect x="10" y="10" width="236" height="236" fill="none" stroke="#F3F8F4" stroke-width="8"/>
+  <path fill="#F3F8F4" fill-rule="evenodd" d="M44 214V106C44 60 80 32 128 32s84 28 84 74v108H44zm40 0V110c0-30 18-50 44-50s44 20 44 50v104H84z"/>
+  <rect x="98" y="112" width="60" height="12" fill="#F3F8F4"/>
+  <rect x="98" y="136" width="38" height="12" fill="#F3F8F4"/>
+  <rect x="144" y="136" width="14" height="12" fill="#B1281F"/>
+  <rect x="98" y="160" width="60" height="12" fill="#F3F8F4"/>
+  <rect x="108" y="192" width="40" height="22" fill="#B1281F"/>
+</svg>

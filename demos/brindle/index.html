@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo · Brindle Vets, 114 Abbeydale Road, Sheffield: small-animal vets since 1987</title>
+  <meta name="description" content="Independent vets for dogs, cats, rabbits and small pets at 114 Abbeydale Road, Sheffield S7 1FF. Book an appointment, see our prices and opening hours, or ring our out-of-hours emergency line on 0114 496 0187.">
+  <meta name="theme-color" content="#09281b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.onload=null;this.media='all'">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    .demo-banner { margin: 0; padding: 0.55rem 1rem; background: #09281b; color: #f7f4ee; font: 600 0.92rem/1.4 "Work Sans", sans-serif; text-align: center; border-bottom: 3px solid #f7f4ee; }
+  </style>
+</head>
+<body>
+  <p class="demo-banner" role="note">Demo website. Brindle Vets is a fictional practice. The address and phone numbers are not real.</p>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="fascia" id="top">
+    <div class="wrap fascia__inner">
+      <a class="wordmark" href="#top" aria-label="Brindle Vets, home">
+        <img class="wordmark__mark" src="logo.svg" alt="" width="36" height="36">
+        <span class="wordmark__name">Brindle Vets</span>
+      </a>
+      <nav class="fascia__nav" aria-label="Main">
+        <ul>
+          <li><a href="#book">Book</a></li>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#visit">Hours &amp; address</a></li>
+        </ul>
+      </nav>
+      <a class="fascia__emergency" href="tel:+441144960187">
+        <span class="fascia__emergency-label">Emergency, day or night</span>
+        <span class="fascia__emergency-number">0114 496 0187</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="opening wrap" aria-labelledby="opening-title">
+      <div class="opening__head">
+        <h1 id="opening-title">Your vets at No.&nbsp;114 Abbeydale Road since&nbsp;1987.</h1>
+        <p class="lede">Dogs, cats, rabbits and small pets, seen by three vets and two nurses in the old bakery on the high street. We’ll tell you what’s wrong, what it costs and what happens next, in plain words.</p>
+      </div>
+
+      <div class="shopfront">
+        <aside class="bay bay--door doorcard" aria-labelledby="door-status">
+          <p class="doorcard__fanlight" aria-hidden="true">114</p>
+          <div class="doorcard__hang" data-doorcard>
+            <svg class="doorcard__cords" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <line x1="50" y1="2" x2="22" y2="40" />
+              <line x1="50" y1="2" x2="78" y2="40" />
+            </svg>
+            <div class="doorcard__card">
+              <h2 class="doorcard__status" id="door-status" aria-live="polite" data-status>Opening hours</h2>
+              <p class="doorcard__detail" data-detail>Mon–Fri 8:00–19:00 · Sat 9:00–13:00 · Sun closed</p>
+              <div class="doorcard__emergency">
+                <p class="doorcard__emergency-label">Emergency, day or night, ring</p>
+                <a class="doorcard__number" href="tel:+441144960187">0114 496 0187</a>
+                <p class="doorcard__note">When we’re closed, this line goes straight to a vet on call.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="bay bay--window bay--left">
+          <h2 class="bay__title">Need to see a vet?</h2>
+          <p>Boosters, check-ups, neutering, or anything that’s worrying you.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#book">Book an appointment</a>
+            <a class="btn btn--quiet" href="tel:+441144960114">Ring reception <span class="nowrap">0114 496 0114</span></a>
+          </div>
+        </div>
+
+        <div class="bay bay--window bay--right">
+          <h2 class="bay__title">Where and when</h2>
+          <p>114 Abbeydale Road, Sheffield S7&nbsp;1FF</p>
+          <p>Mon–Fri 8:00–19:00<br>Sat 9:00–13:00 · Sun closed</p>
+          <p>Consultations £42. <a href="#prices">See all prices</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="book" aria-labelledby="book-title">
+      <div class="book">
+        <div class="section-head book__intro">
+          <h2 id="book-title">Book an appointment</h2>
+          <p>Tell us who’s coming and when suits you. We’ll ring you back to confirm a time, usually within the hour while we’re open.</p>
+          <p class="book__urgent"><strong>Can’t wait?</strong> Ring reception on <a href="tel:+441144960114">0114 496 0114</a>. If we’re closed, ring <a class="signal-link" href="tel:+441144960187">0114 496 0187</a>.</p>
+        </div>
+
+        <form class="form" action="#book" method="post" novalidate data-booking>
+          <div class="form__summary" role="alert" tabindex="-1" hidden data-summary>
+            <h3>Please fix these before we can send your request:</h3>
+            <ul data-summary-list></ul>
+          </div>
+
+          <fieldset class="form__group">
+            <legend>Your pet</legend>
+
+            <div class="field">
+              <label for="pet-name">Pet’s name</label>
+              <input id="pet-name" name="petName" type="text" autocomplete="off" required aria-describedby="pet-name-error">
+              <p class="field__error" id="pet-name-error" hidden></p>
+            </div>
+
+            <fieldset class="field field--choices" aria-describedby="species-error">
+              <legend>Type of animal</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="species" value="Dog" required> Dog</label>
+                <label class="choice"><input type="radio" name="species" value="Cat"> Cat</label>
+                <label class="choice"><input type="radio" name="species" value="Rabbit"> Rabbit</label>
+                <label class="choice"><input type="radio" name="species" value="Small pet"> Other small pet</label>
+              </div>
+              <p class="field__error" id="species-error" hidden></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="reason">What’s the visit for?</label>
+              <select id="reason" name="reason" required aria-describedby="reason-error">
+                <option value="">Choose one</option>
+                <option>Vaccination or booster (£48)</option>
+                <option>Consultation with a vet (£42)</option>
+                <option>Neutering (from £160)</option>
+                <option>Something else</option>
+              </select>
+              <p class="field__error" id="reason-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="notes">Anything we should know? <span class="field__optional">(optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" aria-describedby="notes-hint"></textarea>
+              <p class="field__hint" id="notes-hint">For example: “limping on her back left leg since Sunday”.</p>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend>You</legend>
+
+            <div class="field">
+              <label for="owner-name">Your name</label>
+              <input id="owner-name" name="ownerName" type="text" autocomplete="name" required aria-describedby="owner-name-error">
+              <p class="field__error" id="owner-name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number we can ring</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
+              <p class="field__hint" id="phone-hint">A mobile or landline, for example <span class="nowrap">07700 900123</span>.</p>
+              <p class="field__error" id="phone-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="when">When suits you?</label>
+              <select id="when" name="when">
+                <option>First available</option>
+                <option>Weekday morning (8:00–12:00)</option>
+                <option>Weekday afternoon (12:00–17:00)</option>
+                <option>Weekday evening (17:00–19:00)</option>
+                <option>Saturday morning (9:00–13:00)</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <div class="form__submit">
+            <button class="btn btn--primary" type="submit" data-submit>Request appointment</button>
+            <p class="form__alt">Prefer to talk? Ring <a href="tel:+441144960114">0114 496 0114</a>.</p>
+          </div>
+
+          <div class="form__result" role="status" tabindex="-1" data-result hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" id="prices" aria-labelledby="prices-title">
+      <div class="section-head">
+        <h2 id="prices-title">Prices</h2>
+        <p>What you pay, VAT included. We always tell you the cost before we treat, and we put it in writing if you ask.</p>
+      </div>
+      <ul class="tickets">
+        <li class="ticket">
+          <h3 class="ticket__name">Vaccination</h3>
+          <p class="ticket__desc">Yearly booster for a dog, cat or rabbit, with a full health check from a vet.</p>
+          <p class="ticket__price"><data value="48">£48</data></p>
+        </li>
+        <li class="ticket">
+          <h3 class="ticket__name">Consultation</h3>
+          <p class="ticket__desc">An appointment with a vet about anything that’s worrying you, for any of our patients.</p>
+          <p class="ticket__price"><data value="42">£42</data></p>
+        </li>
+        <li class="ticket">
+          <h3 class="ticket__name">Neutering</h3>
+          <p class="ticket__desc">The price depends on the animal and its size. We’ll give you an exact quote before you book.</p>
+          <p class="ticket__price"><span class="ticket__from">from</span> <data value="160">£160</data></p>
+        </li>
+      </ul>
+      <p class="after-note">Need a price for something else? Ring <a href="tel:+441144960114">0114 496 0114</a> and we’ll tell you over the phone.</p>
+    </section>
+
+    <section class="section wrap" id="team" aria-labelledby="team-title">
+      <div class="section-head">
+        <h2 id="team-title">The team</h2>
+        <p>Three vets and two registered nurses. Most of our patients see the same faces from their first jabs to their old age.</p>
+      </div>
+
+      <h3 class="team__group">Vets</h3>
+      <ul class="team">
+        <li class="person">
+          <div class="placeholder" role="img" aria-label="Photo to come: Helen Marsden at the consulting-room table with a patient, window light, waist up.">
+            <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+            <span class="placeholder__desc" aria-hidden="true">Helen at the consulting-room table with a patient, window light, waist up.</span>
+          </div>
+          <h4 class="person__name">Helen Marsden</h4>
+          <p class="person__role">Senior vet · BVSc MRCVS</p>
+          <p class="person__note">Here since 1998. Sees a lot of our older cats and rabbits.</p>
+        </li>
+        <li class="person">
+          <div class="placeholder" role="img" aria-label="Photo to come: Tom Okafor kneeling on the waiting-room floor with a dog, eye level, natural light.">
+            <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+            <span class="placeholder__desc" aria-hidden="true">Tom kneeling on the waiting-room floor with a dog, eye level, natural light.</span>
+          </div>
+          <h4 class="person__name">Tom Okafor</h4>
+          <p class="person__role">Vet · BVM&amp;S MRCVS</p>
+          <p class="person__note">Does most of our dental work and our dog neutering.</p>
+        </li>
+        <li class="person">
+          <div class="placeholder" role="img" aria-label="Photo to come: Priya Nair behind the reception counter on a Saturday morning, smiling, shop window behind her.">
+            <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+            <span class="placeholder__desc" aria-hidden="true">Priya behind the reception counter on a Saturday morning, shop window behind her.</span>
+          </div>
+          <h4 class="person__name">Priya Nair</h4>
+          <p class="person__role">Vet · BVetMed MRCVS</p>
+          <p class="person__note">Runs the Saturday surgery and our rabbit clinics.</p>
+        </li>
+      </ul>
+
+      <h3 class="team__group">Nurses</h3>
+      <ul class="team">
+        <li class="person">
+          <div class="placeholder" role="img" aria-label="Photo to come: Jess Whitworth weighing a dog on the walk-on scales, the dial visible.">
+            <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+            <span class="placeholder__desc" aria-hidden="true">Jess weighing a dog on the walk-on scales, the dial visible.</span>
+          </div>
+          <h4 class="person__name">Jess Whitworth</h4>
+          <p class="person__role">Head nurse · RVN</p>
+          <p class="person__note">Runs the nurse clinics for weight checks, claws and post-op checks.</p>
+        </li>
+        <li class="person">
+          <div class="placeholder" role="img" aria-label="Photo to come: Callum Hague holding a cat wrapped in a towel in the recovery room, soft light.">
+            <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+            <span class="placeholder__desc" aria-hidden="true">Callum holding a cat wrapped in a towel in the recovery room, soft light.</span>
+          </div>
+          <h4 class="person__name">Callum Hague</h4>
+          <p class="person__role">Nurse · RVN</p>
+          <p class="person__note">Looks after patients staying in after surgery, and rings you with updates.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section wrap" id="visit" aria-labelledby="visit-title">
+      <div class="section-head">
+        <h2 id="visit-title">Opening hours and address</h2>
+      </div>
+      <div class="visit">
+        <div class="visit__hours">
+          <h3>Opening hours</h3>
+          <dl class="hours" data-hours>
+            <div class="hours__row" data-days="1"><dt>Monday</dt><dd><time>8:00</time>–<time>19:00</time></dd></div>
+            <div class="hours__row" data-days="2"><dt>Tuesday</dt><dd><time>8:00</time>–<time>19:00</time></dd></div>
+            <div class="hours__row" data-days="3"><dt>Wednesday</dt><dd><time>8:00</time>–<time>19:00</time></dd></div>
+            <div class="hours__row" data-days="4"><dt>Thursday</dt><dd><time>8:00</time>–<time>19:00</time></dd></div>
+            <div class="hours__row" data-days="5"><dt>Friday</dt><dd><time>8:00</time>–<time>19:00</time></dd></div>
+            <div class="hours__row" data-days="6"><dt>Saturday</dt><dd><time>9:00</time>–<time>13:00</time></dd></div>
+            <div class="hours__row" data-days="0"><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+          <p class="visit__oh">Outside these hours, ring <a class="signal-link" href="tel:+441144960187">0114 496 0187</a> for emergencies. A vet answers.</p>
+        </div>
+        <div class="visit__address">
+          <h3>Find us</h3>
+          <address>
+            Brindle Vets<br>
+            114 Abbeydale Road<br>
+            Sheffield<br>
+            S7 1FF
+          </address>
+          <p>Look for the green-tiled shopfront with 114 above the door. It used to be the bakery.</p>
+          <p><a class="text-link" href="https://www.openstreetmap.org/search?query=114%20Abbeydale%20Road%2C%20Sheffield%20S7%201FF" rel="noopener">Open the address in a map<span class="visually-hidden"> (opens OpenStreetMap)</span></a></p>
+        </div>
+        <div class="placeholder placeholder--wide" role="img" aria-label="Photo to come: the shopfront of 114 Abbeydale Road from across the road in daylight, with the whole fascia and front door in frame.">
+          <span class="placeholder__tag" aria-hidden="true">Photo to come</span>
+          <span class="placeholder__desc" aria-hidden="true">The shopfront of 114 Abbeydale Road from across the road in daylight, with the whole fascia and front door in frame.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fascia fascia--foot">
+    <div class="wrap foot">
+      <div class="foot__mark">
+        <p class="wordmark wordmark--foot"><span class="wordmark__name">Brindle Vets</span></p>
+        <p>An independent practice on Abbeydale Road since 1987.</p>
+      </div>
+      <div>
+        <h2 class="foot__title">Find us</h2>
+        <p>114 Abbeydale Road<br>Sheffield S7 1FF</p>
+        <p>Mon–Fri 8:00–19:00<br>Sat 9:00–13:00 · Sun closed</p>
+      </div>
+      <div>
+        <h2 class="foot__title">Ring us</h2>
+        <p>Reception <a href="tel:+441144960114">0114 496 0114</a></p>
+        <p>Emergencies, day or night <a href="tel:+441144960187">0114 496 0187</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Tidewater Night Ferry">
+  <title>Tidewater Night Ferry</title>
+  <rect width="256" height="256" fill="#1B2025"/>
+  <rect x="10" y="10" width="236" height="236" fill="none" stroke="#F7F3E9" stroke-width="8"/>
+  <rect x="118" y="62" width="12" height="58" fill="#F7F3E9"/>
+  <circle cx="124" cy="52" r="14" fill="#A01675"/>
+  <rect x="78" y="108" width="86" height="28" fill="#F7F3E9"/>
+  <path fill="#F7F3E9" d="M34 136h148l34-26 12 36-16 28H50L34 156z"/>
+  <path fill="none" stroke="#A01675" stroke-width="12" stroke-linecap="square" d="M38 200c22-16 44-16 66 0s44 16 66 0 40-14 52-4"/>
+</svg>
